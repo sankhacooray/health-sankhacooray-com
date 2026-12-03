@@ -1,8 +1,8 @@
 # vitals
 
 A personal field journal — Sankha Cooray's notes on intermittent fasting,
-autophagy, lean-mass hyper-responder profile, and self-tracked metabolic
-experiments.
+a lean-mass hyper-responder lipid profile, and self-tracked metabolic
+experiments, with the published evidence behind each.
 
 Deployed at **[vitals.sankhacooray.com](https://vitals.sankhacooray.com)** via
 GitHub Pages.
@@ -12,7 +12,12 @@ GitHub Pages.
 1. **About** — quiet, long-running self-experiment
 2. **What I Actually Do** — eating window, training, tracking
 3. **Self-Studies from Lab Reports** — LMHR phenotype, glucose/HbA1c, body comp
-4. **Working Beliefs** — autophagy, real food, n=1 learning
+4. **Working Beliefs** — autophagy (as a bet), real food, n=1 learning
+5. **What the Evidence Says** — topic tabs (Fasting · Autophagy · Lipids · Food & sleep · Sources):
+   fact cards with numbered citation chips, a "What is still a guess" card per topic, and a
+   numbered Vancouver reference list. Data lives in the `REFS` / `KNOW` arrays in the inline
+   script right after the section; see "Evidence data" below.
+6. **Live Signal** — Withings scale + watch, trends, research export
 
 ## Files
 
@@ -150,3 +155,16 @@ right away and scrolls to them; unknown or unavailable values fall back to the
 defaults. Week/Month/90 days are rolling windows ending today, so those links
 show the latest data rather than a frozen past week. The URL only changes once
 someone touches the controls (or arrived via a link), via `history.replaceState`.
+
+## Evidence data
+
+`REFS` (bibliography) and `KNOW` (one card per fact, citing `REFS` by id) sit in the inline
+script after `#evidence`. Rules for edits:
+
+- Every reference has a DOI checked against Crossref (title + authors) and its abstract read
+  on PubMed / Europe PMC; volume/pages come from the Crossref or PubMed record, never memory.
+- Word each card no stronger than its source; animal/cell work is labelled as such; each topic
+  ends with a "What is still a guess" card (`guess: true`).
+- `fix` adds the green tag ("Claim softened", "Definition added") where page copy was changed.
+- Topics with 4 cards render 2 × 2, 5 cards render 3 + 2 (last card spans two), so no grid
+  cell is left empty; more than fits one screen pages behind the dots (desktop only).

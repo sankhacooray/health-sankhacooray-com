@@ -1,7 +1,7 @@
 {
   "name": "vitals — Sankha Cooray",
   "short_name": "vitals",
-  "description": "Personal field notes on intermittent fasting, autophagy, lean-mass hyper-responder profile, and live self-tracked metabolic vitals.",
+  "description": "Personal field notes on intermittent fasting, a lean-mass hyper-responder lipid profile and live self-tracked metabolic vitals.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

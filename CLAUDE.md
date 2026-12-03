@@ -7,6 +7,13 @@ this file holds the context and gotchas behind them.
 
 ## State (2026-10-25)
 
+- **Research pass (3 Dec 2026, local only, not deployed):** new section 05 "What the Evidence
+  Says" (`#evidence`, nav link "evidence"; Live is now 06, contact 07) with 17 verified
+  references. Softened copy: autophagy protocol card + belief ("A bet on autophagy"), LMHR
+  wording in About and the self-study card, "Track the system", "n = 1", "Sleep before
+  supplements"; meta/OG/Twitter/manifest descriptions no longer list autophagy. Note: the 2025
+  KETO-CTA one-year follow-up (doi 10.1016/j.jacadv.2025.101686) was retracted in 2026 —
+  don't cite it. Withings code paths untouched.
 - Live Worker version `90aea26a` (31 Oct 2026): Instrument Serif woff2 preloads + size-adjusted local
   fallback fonts, because non-blocking Google Fonts made the hero re-wrap on swap (desktop CLS 0.34 → 0.002).
   The preload URLs are Google's versioned files (instrumentserif v5); if Google bumps them the preload is
